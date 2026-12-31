@@ -1,0 +1,698 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\checkout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:checkout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\checkout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:checkout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\accessories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:accessories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\perfume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:perfume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\clothing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:clothing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\clothing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:clothing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\accessories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:accessories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\add to cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:add to cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\perfume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:perfume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|C:\\Users\\Lenovo\\Documents\\hamari mehnat\\customermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:customermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\add to cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:add to cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\customermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:customermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|c:\\users\\lenovo\\documents\\hamari mehnat\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16E5A4E4-3E69-4BBA-9AC4-D5CD4AD2F018}|WinFormsApp6.csproj|solutionrelative:form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "checkout.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\checkout.cs",
+              "RelativeDocumentMoniker": "checkout.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\checkout.cs",
+              "RelativeToolTip": "checkout.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T05:18:44.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "query.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\query.cs",
+              "RelativeDocumentMoniker": "query.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\query.cs [Design]",
+              "RelativeToolTip": "query.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T05:17:27.024Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T05:15:13.799Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "sales.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\sales.cs",
+              "RelativeDocumentMoniker": "sales.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\sales.cs [Design]",
+              "RelativeToolTip": "sales.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:10:03.218Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form14.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form14.cs",
+              "RelativeDocumentMoniker": "Form14.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form14.cs [Design]",
+              "RelativeToolTip": "Form14.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:17:24.897Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "accessories.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\accessories.cs",
+              "RelativeDocumentMoniker": "accessories.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\accessories.cs",
+              "RelativeToolTip": "accessories.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwCoAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:16:13.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form6.cs",
+              "RelativeDocumentMoniker": "Form6.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form6.cs",
+              "RelativeToolTip": "Form6.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAmwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:55:18.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "sales.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\sales.cs",
+              "RelativeDocumentMoniker": "sales.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\sales.cs",
+              "RelativeToolTip": "sales.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:10:47.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "product.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\product.cs",
+              "RelativeDocumentMoniker": "product.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\product.cs [Design]",
+              "RelativeToolTip": "product.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T03:41:06.349Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form12.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form12.cs",
+              "RelativeDocumentMoniker": "Form12.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form12.cs",
+              "RelativeToolTip": "Form12.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAAABcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T03:38:21.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "checkout.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\checkout.cs",
+              "RelativeDocumentMoniker": "checkout.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\checkout.cs [Design]",
+              "RelativeToolTip": "checkout.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T09:47:26.462Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "product.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\product.cs",
+              "RelativeDocumentMoniker": "product.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\product.cs",
+              "RelativeToolTip": "product.cs",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAiwKMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:56:27.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form12.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form12.cs",
+              "RelativeDocumentMoniker": "Form12.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form12.cs [Design]",
+              "RelativeToolTip": "Form12.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T03:38:16.074Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form8.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form8.cs",
+              "RelativeDocumentMoniker": "Form8.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form8.cs [Design]",
+              "RelativeToolTip": "Form8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:55:28.868Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form9.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form9.cs",
+              "RelativeDocumentMoniker": "Form9.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form9.cs [Design]",
+              "RelativeToolTip": "Form9.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:11:50.035Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:53:40.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "perfume.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\perfume.cs",
+              "RelativeDocumentMoniker": "perfume.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\perfume.cs [Design]",
+              "RelativeToolTip": "perfume.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:14:30.863Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form13.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form13.cs",
+              "RelativeDocumentMoniker": "Form13.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form13.cs [Design]",
+              "RelativeToolTip": "Form13.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:17:55.75Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form13.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form13.cs",
+              "RelativeDocumentMoniker": "Form13.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form13.cs",
+              "RelativeToolTip": "Form13.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAywCAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T03:36:40.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form10.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form10.cs",
+              "RelativeDocumentMoniker": "Form10.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form10.cs [Design]",
+              "RelativeToolTip": "Form10.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:11:54.918Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form11.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form11.cs",
+              "RelativeDocumentMoniker": "Form11.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form11.cs [Design]",
+              "RelativeToolTip": "Form11.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:12:39.091Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form14.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form14.cs",
+              "RelativeDocumentMoniker": "Form14.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form14.cs",
+              "RelativeToolTip": "Form14.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAA2wBoAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:17:32.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "clothing.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\clothing.cs",
+              "RelativeDocumentMoniker": "clothing.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\clothing.cs [Design]",
+              "RelativeToolTip": "clothing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:15:10.02Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "clothing.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\clothing.cs",
+              "RelativeDocumentMoniker": "clothing.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\clothing.cs",
+              "RelativeToolTip": "clothing.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAowCYAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:15:18.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "accessories.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\accessories.cs",
+              "RelativeDocumentMoniker": "accessories.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\accessories.cs [Design]",
+              "RelativeToolTip": "accessories.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:16:03.594Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "medicine.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\medicine.cs",
+              "RelativeDocumentMoniker": "medicine.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\medicine.cs",
+              "RelativeToolTip": "medicine.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAowCQAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:14:41.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "medicine.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\medicine.cs",
+              "RelativeDocumentMoniker": "medicine.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\dbsproject\\dbsproject\\medicine.cs [Design]",
+              "RelativeToolTip": "..\\dbsproject\\dbsproject\\medicine.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:13:48.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Form11.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form11.cs",
+              "RelativeDocumentMoniker": "Form11.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form11.cs",
+              "RelativeToolTip": "Form11.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAACsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:12:55.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "add to cart.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\add to cart.cs",
+              "RelativeDocumentMoniker": "add to cart.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\dbsproject\\dbsproject\\add to cart.cs [Design]",
+              "RelativeToolTip": "..\\dbsproject\\dbsproject\\add to cart.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T09:40:46.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "food.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\food.cs",
+              "RelativeDocumentMoniker": "food.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\dbsproject\\dbsproject\\food.cs [Design]",
+              "RelativeToolTip": "..\\dbsproject\\dbsproject\\food.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:56:51.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "food.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\food.cs",
+              "RelativeDocumentMoniker": "food.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\food.cs",
+              "RelativeToolTip": "food.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAQwCsAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:57:01.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Form7.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form7.cs",
+              "RelativeDocumentMoniker": "Form7.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form7.cs [Design]",
+              "RelativeToolTip": "Form7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T11:11:13.216Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "perfume.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\perfume.cs",
+              "RelativeDocumentMoniker": "perfume.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\perfume.cs",
+              "RelativeToolTip": "perfume.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwCQAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:56:21.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "customermanagement.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\customermanagement.cs",
+              "RelativeDocumentMoniker": "customermanagement.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\customermanagement.cs",
+              "RelativeToolTip": "customermanagement.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:57:35.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "customermanagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\customermanagement.cs",
+              "RelativeDocumentMoniker": "customermanagement.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\dbsproject\\dbsproject\\customermanagement.cs [Design]",
+              "RelativeToolTip": "..\\dbsproject\\dbsproject\\customermanagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:57:30.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Form9.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form9.cs",
+              "RelativeDocumentMoniker": "Form9.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form9.cs",
+              "RelativeToolTip": "Form9.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAwwB8AAACMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:55:56.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Form8.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form8.cs",
+              "RelativeDocumentMoniker": "Form8.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form8.cs",
+              "RelativeToolTip": "Form8.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAIwC0AAACYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:55:35.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "add to cart.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\add to cart.cs",
+              "RelativeDocumentMoniker": "add to cart.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\add to cart.cs",
+              "RelativeToolTip": "add to cart.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAA4wLMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T09:44:24.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form5.cs",
+              "RelativeDocumentMoniker": "Form5.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form5.cs",
+              "RelativeToolTip": "Form5.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:55:13.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form4.cs",
+              "RelativeToolTip": "Form4.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAA4wAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T10:55:03.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Form10.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form10.cs",
+              "RelativeDocumentMoniker": "Form10.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\hamari mehnat\\Form10.cs",
+              "RelativeToolTip": "Form10.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAowCUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-15T14:12:22.479Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
